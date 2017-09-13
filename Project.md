@@ -59,7 +59,7 @@ Relationships to Objects: May have one or many permissions (and thereby spaces).
 ### Student #
 Students can request access, request update, and view their current permissions only.
 
-Goals: Search for a space. Request permission for a space. Request permission date/time extension.
+Goals: Search for a space. Request permission for a space. Request permission date/time extension. View current permissions approved/pending/denied for them.
 
 Relationships to other Human Users: May have one or many approvers, May be connected to other Students and fac/staff through groups. Has one role.
 
@@ -77,7 +77,7 @@ Relationships to other Objects: Same as student.
 ### Approver #
 Same as Fac/Staff but can also approve access to spaces they control. Can also search and view all permissions for the space they control.
 
-Goals: Same as Fac/Staff but additionally: Approve permission for their spaces. Enter permission for the spaces they approve without needing 1st level approval.  Do the same for an entire group. Notify requesting user of denials.
+Goals: Same as Fac/Staff but additionally: Approve permission for their spaces. Enter permission for the spaces they approve without needing 1st level approval.  Do the same for an entire group. Notify requesting user of denials. View approved/pending/denied permissions for each space they control.
 
 Relationships to other Human Users: Same as student.
 
